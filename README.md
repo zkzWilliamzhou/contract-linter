@@ -1,5 +1,7 @@
 # contract-linter
 
+> **Install note (2026-12-03):** this project is not yet published to npm/PyPI. Install directly from GitHub until the first registry release.
+
 **C++26 Contracts-aware static analysis for development-time safety verification - catch precondition/postcondition violations before runtime**
 
 [![C++26](https://img.shields.io/badge/C%2B%2B26-active-green)](https://isocpp.org/std/status)
@@ -61,7 +63,7 @@ contract-linter --format json src/
 
 ```bash
 # 通过pip安装
-pip install contract-linter
+pip install "git+https://github.com/zkzWilliamzhou/contract-linter.git"
 
 # 或从源码构建
 git clone https://github.com/zkzWilliamzhou/contract-linter.git
@@ -75,7 +77,7 @@ pip install -e .
 ### GitHub Actions
 ```yaml
 - name: Install Contract Linter
-  run: pip install contract-linter
+  run: pip install "git+https://github.com/zkzWilliamzhou/contract-linter.git"
 
 - name: Run Contract Linter
   run: contract-linter --ci-mode src/*.cpp
